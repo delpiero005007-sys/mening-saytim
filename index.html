@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahalliy Olimpiadalar — Bilimingizni Sinovdan O'tkazing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--bottom" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 3l7 4v5c0 5-3.5 8.5-7 9.8C8.5 20.5 5 17 5 12V7l7-4z" />
+            <path d="M9.5 12.2l1.8 1.8 3.7-3.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="logo__text">Olimpiada<span class="logo__accent">.uz</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Asosiy navigatsiya">
+        <a href="#malumotlar" class="nav__link">Ma'lumotlar</a>
+        <a href="#qoidalar" class="nav__link">Qoidalar</a>
+        <a href="#royxat" class="nav__cta">Ro'yxatdan o'tish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__card">
+          <div id="hero-particles" class="hero__particles" aria-hidden="true"></div>
+          <div class="hero__content">
+            <div class="badge">
+              <span class="badge__dot" aria-hidden="true"></span>
+              2026-yilgi tuman va shahar bosqichi
+            </div>
+
+            <h1 class="hero__title">
+              Mahalliy fan olimpiadalarida <span class="text-gradient">g'oliblik sari</span> qadam tashlang
+            </h1>
+
+            <p class="hero__subtitle">
+              Matematika, fizika, informatika va tabiiy fanlar bo'yicha eng iqtidorli
+              o'quvchilar bellashuvi. O'z bilimingizni namoyish eting va viloyat bosqichiga
+              yo'llanma oling.
+            </p>
+
+            <div class="countdown" aria-label="Tadbir boshlanishigacha qolgan vaqt">
+              <p id="cd-status" class="countdown__label">Boshlanishigacha qolgan vaqt (15-dekabr, 09:00):</p>
+              <div class="countdown__grid">
+                <div class="countdown__item">
+                  <span id="cd-days" class="countdown__value">00</span>
+                  <span class="countdown__unit">Kun</span>
+                </div>
+                <div class="countdown__item">
+                  <span id="cd-hours" class="countdown__value">00</span>
+                  <span class="countdown__unit">Soat</span>
+                </div>
+                <div class="countdown__item">
+                  <span id="cd-minutes" class="countdown__value">00</span>
+                  <span class="countdown__unit">Daqiqa</span>
+                </div>
+                <div class="countdown__item">
+                  <span id="cd-seconds" class="countdown__value">00</span>
+                  <span class="countdown__unit">Soniya</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__actions">
+              <a href="#royxat" class="btn btn--primary">
+                <span>Ro'yxatdan o'tish</span>
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="#malumotlar" class="btn btn--ghost">Batafsil ma'lumot</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="malumotlar" class="details">
+      <div class="container">
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="3" />
+                <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="card__label">Sana</span>
+            <h2 class="card__title">20-dekabr, 2026</h2>
+            <a href="#sana-modal" class="card__btn">
+              <span>Jadvalni ko'rish</span>
+              <svg class="card__btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </div>
+            <span class="card__label">Manzil</span>
+            <h2 class="card__title">Yoshlar Markazi</h2>
+            <a href="#manzil-modal" class="card__btn">
+              <span>Manzilni ko'rish</span>
+              <svg class="card__btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="card card--featured">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M17 6h2a2 2 0 012 2v1a3 3 0 01-3 3h-1M7 6H5a2 2 0 00-2 2v1a3 3 0 003 3h1" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="card__label">Sovrin</span>
+            <h2 class="card__title">15 000 000 so'm</h2>
+            <a href="#sovrin-modal" class="card__btn">
+              <span>Sovrinlarni ko'rish</span>
+              <svg class="card__btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <div id="sana-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="sana-modal-title">
+        <div class="modal__backdrop"></div>
+        <div class="modal__card">
+          <h3 id="sana-modal-title" class="modal__title">20-dekabr, 2026 — Jadval</h3>
+          <p class="modal__desc">
+            Bellashuv soat 09:00 da boshlanadi. Ishtirokchilarni ro'yxatga olish
+            08:00 dan 08:45 gacha davom etadi.
+          </p>
+          <a href="#malumotlar" class="btn btn--primary btn--full">Yopish</a>
+        </div>
+      </div>
+
+      <div id="manzil-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="manzil-modal-title">
+        <div class="modal__backdrop"></div>
+        <div class="modal__card">
+          <h3 id="manzil-modal-title" class="modal__title">Yoshlar Markazi</h3>
+          <p class="modal__desc">
+            Toshkent shahri, Amir Temur shoh ko'chasi, 45-uy. Barcha tumanlar
+            uchun qulay va zamonaviy auditoriyalar.
+          </p>
+          <div class="card-modal__actions">
+            <a
+              href="https://maps.google.com/?q=Toshkent,+Amir+Temur+shoh+ko'chasi,+45"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary btn--full"
+            >
+              Xaritada ochish
+            </a>
+            <a href="#malumotlar" class="btn btn--ghost btn--full">Yopish</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="sovrin-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="sovrin-modal-title">
+        <div class="modal__backdrop"></div>
+        <div class="modal__card">
+          <h3 id="sovrin-modal-title" class="modal__title">Sovrin jamg'armasi</h3>
+          <p class="modal__desc">
+            G'oliblar 15 000 000 so'm pul mukofoti, maxsus diplomlar, zamonaviy
+            noutbuklar hamda keyingi bosqichga yo'llanma bilan taqdirlanadi.
+          </p>
+          <a href="#malumotlar" class="btn btn--primary btn--full">Yopish</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- qoidalar bo'limi: sarlavha va 3 bandli ro'yxat -->
+    <section id="qoidalar" class="rules">
+      <div class="container">
+        <div class="rules__header">
+          <span class="rules__eyebrow">Muhim tartib</span>
+          <h2 class="rules__title">Olimpiada qoidalari</h2>
+        </div>
+        <ol class="rules__list">
+          <li class="rules__item">
+            <span class="rules__num" aria-hidden="true">01</span>
+            <h3 class="rules__item-title">Vaqtida kelish va hujjatlar</h3>
+            <p class="rules__item-desc">
+              Ishtirokchilar 08:45 gacha shaxsni tasdiqlovchi hujjat (guvohnoma
+              yoki pasport) bilan ro'yxatdan o'tishlari shart.
+            </p>
+          </li>
+          <li class="rules__item">
+            <span class="rules__num" aria-hidden="true">02</span>
+            <h3 class="rules__item-title">Halol bellashuv tartibi</h3>
+            <p class="rules__item-desc">
+              Sinov jarayonida telefon, aqlli soat, kalkulyator va boshqa
+              qo'shimcha qurilmalardan foydalanish taqiqlanadi.
+            </p>
+          </li>
+          <li class="rules__item">
+            <span class="rules__num" aria-hidden="true">03</span>
+            <h3 class="rules__item-title">Ajratilgan vaqt va natijalar</h3>
+            <p class="rules__item-desc">
+              Topshiriqlarni bajarish uchun 120 daqiqa beriladi, yakuniy
+              natijalar shu kunning o'zida e'lon qilinadi.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="royxat" class="register">
+      <div class="container">
+        <div class="register__box">
+          <div class="register__info">
+            <h2 class="register__title">Ishtirok etish uchun ro'yxatdan o'ting</h2>
+            <p class="register__text">
+              Arizalar 18-dekabr soat 23:59 gacha qabul qilinadi. Ro'yxatdan o'tish
+              mutlaqo bepul.
+            </p>
+          </div>
+
+          <form class="register__form" action="#royxat-yuborildi">
+            <div class="form-row">
+              <label class="field">
+                <span class="field__label">Ism va familiya</span>
+                <input
+                  type="text"
+                  class="field__input"
+                  placeholder="Masalan: Azizbek Karimov"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Telefon raqami</span>
+                <input
+                  type="tel"
+                  class="field__input"
+                  placeholder="+998 90 123 45 67"
+                  required
+                />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label class="field">
+                <span class="field__label">Fan yo'nalishi</span>
+                <select class="field__input" required>
+                  <option value="" disabled selected>Yo'nalishni tanlang</option>
+                  <option value="matematika">Matematika</option>
+                  <option value="fizika">Fizika</option>
+                  <option value="informatika">Informatika</option>
+                  <option value="kimyo">Kimyo va biologiya</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Sinf / Kurs</span>
+                <select class="field__input" required>
+                  <option value="" disabled selected>Sinfni tanlang</option>
+                  <option value="8">8-sinf</option>
+                  <option value="9">9-sinf</option>
+                  <option value="10">10-sinf</option>
+                  <option value="11">11-sinf / Litsey</option>
+                </select>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Ro'yxatdan o'tishni tasdiqlash
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="royxat-yuborildi" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__backdrop"></div>
+    <div class="modal__card">
+      <div class="modal__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <h3 id="modal-title" class="modal__title">Arizangiz qabul qilindi!</h3>
+      <p class="modal__desc">
+        Olimpiada qoidalari va ishtirokchi chiptasi ko'rsatilgan telefon raqamingizga
+        SMS orqali yuboriladi.
+      </p>
+      <a href="#" class="btn btn--primary btn--full">Yopish</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Mahalliy Olimpiadalar Tashkiliy Qo'mitasi</p>
+      <p>Aloqa: +998 (71) 200-00-26</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
